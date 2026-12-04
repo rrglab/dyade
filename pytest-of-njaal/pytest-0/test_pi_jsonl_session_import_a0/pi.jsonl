@@ -1,0 +1,3 @@
+{"type": "session", "id": "abc", "cwd": "/work"}
+{"type": "message", "id": "m1", "message": {"role": "user", "content": "hi"}}
+{"type": "message", "id": "m2", "message": {"role": "assistant", "content": "done"}}
