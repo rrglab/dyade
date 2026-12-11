@@ -20,3 +20,20 @@ python dyade_unified_memory.py --db demo.sqlite search --owner demo --project ex
 The search example creates a local empty demonstration database. Use a disposable checkout or remove the demo database after trying it.
 
 MIT.
+
+## Scoped reflection candidates
+
+`dyade_reflection.snapshot` reads a bounded, single-project evidence view from
+the existing DyadeMemory store. `model_view` returns source IDs and observation
+payloads; the host retains scope and a content-addressed snapshot. `admit`
+requires at least two distinct cited payloads, an explicit semantic reviewer
+returning true, and unchanged scoped readback before and after review. A
+reflection is only a candidate with no authority; callers must protect private
+data and establish reviewer independence. The receipt is a deterministic
+digest, not a signature, and the snapshot covers the selected view rather
+than the entire database. Identical content is not counted twice.
+
+Independent implementation inspired by Muse grounded reflection
+(https://github.com/wlsdks/muse-agent, MIT) and AttuneGraph's separate
+model view and evidence proof (https://github.com/wlsdks/attunegraph,
+Apache-2.0). Neither upstream engine is a dependency.
