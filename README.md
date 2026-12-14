@@ -19,7 +19,7 @@ python dyade_unified_memory.py --db demo.sqlite search --owner demo --project ex
 
 The search example creates a local empty demonstration database. Use a disposable checkout or remove the demo database after trying it.
 
-MIT.
+[RSAL 1.0](LICENSE), source-available.
 
 ## Scoped reflection candidates
 
@@ -37,3 +37,6 @@ Independent implementation inspired by Muse grounded reflection
 (https://github.com/wlsdks/muse-agent, MIT) and AttuneGraph's separate
 model view and evidence proof (https://github.com/wlsdks/attunegraph,
 Apache-2.0). Neither upstream engine is a dependency.
+
+## Licensing
+Prospective releases follow [RSAL 1.0](LICENSE): free internal commercial use for up to two human users; commercial licensing from the third. AI agents do not count as people. Prior MIT grants remain valid; see [historical notice](LICENSE-LEGACY-MIT.txt). Paid subscriptions follow the [commercial policy](https://github.com/rrglab/rrglab/blob/main/COMMERCIAL-SUBSCRIPTION-POLICY.txt).
